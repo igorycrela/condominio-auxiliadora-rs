@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Arquivos temporarios do Excel (lock)
+~$*.xlsx
+~$*.xlsm
+
+# Saidas de teste geradas localmente
+arquivos excel/retorno/_gerado*/
